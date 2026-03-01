@@ -1,6 +1,6 @@
 console.log("Video 17")
 
-var name = "Phung Thi Hue";
+let name = "Phung Thi Hue";
 
 const name1 = 'Hue';
 
